@@ -267,13 +267,21 @@
       "source": "https://www.youtube.com/watch?v=HA9NRVIE9ko&t=427s"
     },
     "4": {
+      "basis": "observed_incomplete_lift",
       "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -175,
+      "observation": "杠铃回落至胸前，两侧保护员接住并协助抬回架上。",
+      "platform_source": "https://www.youtube.com/watch?v=HA9NRVIE9ko&t=1083s",
+      "recorded_signals": [
         "F",
         "Y",
         "F"
       ],
-      "kg": -175,
-      "source": "https://www.youtube.com/watch?v=HA9NRVIE9ko&t=1083s"
+      "source": "https://www.youtube.com/watch?v=HA9NRVIE9ko&t=1075s"
     },
     "5": {
       "judges": [
@@ -523,6 +531,17 @@
       ],
       "kg": 87.5,
       "source": "https://www.youtube.com/watch?v=BPmQOxDP4ks&t=6950s"
+    },
+    "8": {
+      "basis": "observed_incomplete_lift",
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -92.5,
+      "observation": "握杠发力后松手，杠片一直在地面。",
+      "source": "https://www.youtube.com/watch?v=BPmQOxDP4ks&t=7589s"
     }
   },
   "G1253-32429": {
@@ -713,6 +732,17 @@
       "kg": -300,
       "source": "https://www.youtube.com/watch?v=SxrQ_mNnbno&t=2482s"
     },
+    "2": {
+      "basis": "observed_incomplete_lift",
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -300,
+      "observation": "蹲到底后未能站起，杠铃离肩，保护员上前。",
+      "source": "https://www.youtube.com/watch?v=SxrQ_mNnbno&t=3697s"
+    },
     "3": {
       "judges": [
         "B",
@@ -777,6 +807,17 @@
       ],
       "kg": 225,
       "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=4236s"
+    },
+    "5": {
+      "basis": "observed_incomplete_lift",
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -160,
+      "observation": "卧推第三把。侧面镜头可见杠铃在胸前推起一段后停住、回落，双肘仍屈曲。约8747.0–8748.3秒两端保护员托住杠铃，一同抬回架。",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=8745s"
     },
     "7": {
       "kg": -250,
@@ -982,13 +1023,21 @@
       "source": "https://www.youtube.com/watch?v=Xs9UVyAafjY&t=8172s"
     },
     "7": {
+      "basis": "observed_incomplete_lift",
       "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -212.5,
+      "observation": "硬拉发力后杠铃仍在台面，运动员松手离开。",
+      "platform_source": "https://www.youtube.com/watch?v=Xs9UVyAafjY&t=8789s",
+      "recorded_signals": [
         "F",
         "F",
         "F"
       ],
-      "kg": -212.5,
-      "source": "https://www.youtube.com/watch?v=Xs9UVyAafjY&t=8789s"
+      "source": "https://www.youtube.com/watch?v=Xs9UVyAafjY&t=8781s"
     },
     "8": {
       "judges": [
@@ -1475,6 +1524,17 @@
       "kg": 130,
       "observed_at": 8846.15,
       "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=8845s"
+    },
+    "8": {
+      "basis": "reported",
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -147.5,
+      "source": "2026年白沙东亚暨东南亚经典力量举锦标赛判灯补录",
+      "video": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=9654s"
     }
   },
   "I48db844426d4d6": {
@@ -1641,6 +1701,30 @@
       ],
       "kg": -250,
       "source": "https://www.youtube.com/watch?v=-Kz12Y8zlgU&t=10075s"
+    }
+  },
+  "I4caa46fc013da1": {
+    "2": {
+      "basis": "observed_incomplete_lift",
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -197.5,
+      "observation": "下蹲到底后略升又下沉，由保护员接杠。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=1296s"
+    },
+    "8": {
+      "basis": "observed_incomplete_lift",
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -170,
+      "observation": "握杠发力后松手站起，杠片仍在台面。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=8447s"
     }
   },
   "I4d17c82d7d2870": {
@@ -2600,6 +2684,17 @@
     }
   },
   "I6c047365d25593": {
+    "5": {
+      "basis": "observed_incomplete_lift",
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -150,
+      "observation": "卧推第三把。正面6076.5–6077.75秒压到胸口后推到半程，6078.25–6078.75秒杠铃明显回落，6079秒左右两侧保护员接住再抬回架。侧面慢放6093.25–6094.0秒可见杠铃下降，保护员手托住套筒/杠端。",
+      "source": "https://www.youtube.com/watch?v=rNExfOnODlA&t=6075s"
+    },
     "6": {
       "judges": [
         "W",
@@ -3972,6 +4067,17 @@
     }
   },
   "Ia0d8045fd0c4c5": {
+    "2": {
+      "basis": "observed_incomplete_lift",
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -160,
+      "observation": "深蹲在底部停住，保护员托杠扶起。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=1218s"
+    },
     "7": {
       "judges": [
         "W",
