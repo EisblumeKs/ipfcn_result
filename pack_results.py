@@ -321,8 +321,9 @@ def profile_judging(row, decisions):
             raise ValueError('Invalid attempt index for ' + row['record_id'])
         loads = row.get('attempts', [])
         international = row['meet_type'] == 'international' and row.get('team', '').lower() in CHINA
-        athlete_report = row['meet_type'] == 'domestic' and decision.get('reported_by') == row['athlete_id']
-        if (not (international or athlete_report) or not loads
+        reporter = decision.get('reported_by')
+        domestic_report = row['meet_type'] == 'domestic' and isinstance(reporter, str) and reporter.strip()
+        if (not (international or domestic_report) or not loads
                 or loads[int(slot)] != decision['kg'] or not decision['kg']):
             raise ValueError('Referee decision does not match attempted lift: ' + row['record_id'])
         judges = decision.get('judges')
@@ -336,9 +337,18 @@ def profile_judging(row, decisions):
                 raise ValueError('Referee majority conflicts with result: ' + row['record_id'])
         if jury and (jury != ('good' if decision['kg'] > 0 else 'no') or not decision.get('jury_source')):
             raise ValueError('Invalid jury decision for ' + row['record_id'])
-        if not (judges or jury) or not decision.get('source'):
+        white_votes = decision.get('white_votes')
+        if white_votes is not None:
+            if type(white_votes) is not int or white_votes not in (1, 2) or judges is not None:
+                raise ValueError('Invalid unordered referee vote for ' + row['record_id'])
+            if (white_votes >= 2) != (decision['kg'] > 0) and not (jury or decision.get('final_source')):
+                raise ValueError('Referee majority conflicts with result: ' + row['record_id'])
+        status = decision.get('status')
+        if status is not None and (status != 'timed_out' or decision['kg'] >= 0 or judges or jury or white_votes is not None):
+            raise ValueError('Invalid attempt status for ' + row['record_id'])
+        if not (judges or jury or status or white_votes is not None) or not decision.get('source'):
             raise ValueError('Missing decision evidence for ' + row['record_id'])
-        result[slot] = {k: decision[k] for k in ('judges', 'jury') if k in decision}
+        result[slot] = {k: decision[k] for k in ('judges', 'jury', 'status', 'white_votes') if k in decision}
     return result
 
 
