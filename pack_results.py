@@ -314,6 +314,32 @@ def gl_preview(rows):
     return {'rows':result,'counts':counts}
 
 
+def profile_judging(row, decisions):
+    result = {}
+    for slot, decision in decisions.items():
+        if not re.fullmatch(r'[0-8]', slot):
+            raise ValueError('Invalid attempt index for ' + row['record_id'])
+        loads = row.get('attempts', [])
+        if (row['meet_type'] != 'international' or row.get('team', '').lower() not in CHINA
+                or not loads or loads[int(slot)] != decision['kg'] or not decision['kg']):
+            raise ValueError('Referee decision does not match attempted lift: ' + row['record_id'])
+        judges = decision.get('judges')
+        jury = decision.get('jury')
+        if judges is not None:
+            if (not isinstance(judges, list) or len(judges) != 3 or any(
+                    not isinstance(j, str) or (j not in ('W', 'F') and
+                    (not re.fullmatch(r'[RBY]{1,3}', j) or len(set(j)) != len(j))) for j in judges)):
+                raise ValueError('Invalid referee decisions for ' + row['record_id'])
+            if not jury and (judges.count('W') >= 2) != (decision['kg'] > 0) and not decision.get('final_source'):
+                raise ValueError('Referee majority conflicts with result: ' + row['record_id'])
+        if jury and (jury != ('good' if decision['kg'] > 0 else 'no') or not decision.get('jury_source')):
+            raise ValueError('Invalid jury decision for ' + row['record_id'])
+        if not (judges or jury) or not decision.get('source'):
+            raise ValueError('Missing decision evidence for ' + row['record_id'])
+        result[slot] = {k: decision[k] for k in ('judges', 'jury') if k in decision}
+    return result
+
+
 def pack(csv_path, metadata, output):
     changed_titles={}
     updates_path = csv_path.with_suffix('.updates.json')
@@ -321,6 +347,8 @@ def pack(csv_path, metadata, output):
     rows=load_rows(csv_path,metadata,changed_titles,changes)
     attempts_path = csv_path.with_suffix('.attempts.json')
     attempts = json.loads(attempts_path.read_text(encoding='utf-8')) if attempts_path.exists() else {}
+    judging_path = csv_path.with_suffix('.judging.json')
+    judging = json.loads(judging_path.read_text(encoding='utf-8')) if judging_path.exists() else {}
     countries=metadata.get('athleteCountries',{})
     additional_profiles=set(metadata.get('additionalAthleteProfiles', ()))
     people=defaultdict(list)
@@ -377,6 +405,9 @@ def pack(csv_path, metadata, output):
                         (row['discipline'] == 'B' and any(load is not None for load in loads[:3] + loads[6:]))):
                     raise ValueError('Invalid attempts for ' + row['record_id'])
                 row = dict(row, attempts=loads)
+            decisions = judging.pop(row['record_id'], None)
+            if decisions:
+                row = dict(row, judging=profile_judging(row, decisions))
             profile_rows.append(row)
         bucket['profiles'][key]={'file':asset('athlete',profile_rows),'ids':[r['record_id'] for r in group]}
         classes=sorted({r['weight_class'] for r in group if r['weight_class']},key=lambda c:(float(c.rstrip('+')),c.endswith('+')))
@@ -385,6 +416,8 @@ def pack(csv_path, metadata, output):
         if representative.get('status'):
             record['status'] = representative['status']
         search.append({'record':record,'classes':classes,'aliases':list(aliases)})
+    if judging:
+        raise ValueError('Unmatched referee decisions: ' + ', '.join(judging))
     scope_rows={}
     ranking={d:[] for d in DISCIPLINES}
     for r in rows:

@@ -217,17 +217,20 @@ def national_records(rows, metrics):
             'meetFields': MEET_FIELDS, 'meets': meets}
 
 
-def international_records(rows):
+def international_records(rows, scope):
+    fields = (*INTERNATIONAL_FIELDS, 'name_zh', 'athlete_id') if scope == 'asia' else INTERNATIONAL_FIELDS
     events, sources, entries = {}, {}, []
     for row in rows:
         event = tuple(row[k] for k in INTERNATIONAL_EVENT)
         event_index = events.setdefault(event, len(events))
         source_index = sources.setdefault(row['source'], len(sources))
         # Fail loudly on new input fields rather than silently dropping future source annotations.
-        if row.keys() != set(INTERNATIONAL_EVENT) | set(INTERNATIONAL_FIELDS) | {'source'}:
+        required = set(INTERNATIONAL_EVENT) | set(INTERNATIONAL_FIELDS) | {'source'}
+        optional = {'name_zh', 'athlete_id'} if scope == 'asia' and row['country'] == 'CHN' else set()
+        if not required <= row.keys() <= required | optional:
             raise ValueError('Unexpected international record fields')
-        entries.append([event_index, source_index, *[row[k] for k in INTERNATIONAL_FIELDS]])
-    return {'fields': INTERNATIONAL_FIELDS, 'eventFields': INTERNATIONAL_EVENT, 'events': list(events),
+        entries.append([event_index, source_index, *[row.get(k) for k in fields]])
+    return {'fields': fields, 'eventFields': INTERNATIONAL_EVENT, 'events': list(events),
             'sources': list(sources), 'entries': entries}
 
 
@@ -253,7 +256,7 @@ def build_analytics(ranking, asset, archive_rows):
             'classes': classes, 'all': sample(rows, metrics),
             'years': {str(year): asset('samples', sample(group, metrics)) for year, group in by_year.items()},
             'national': national_records(rows, metrics),
-            **{scope: international_records(r for r in entries if r['discipline'] == discipline)
+            **{scope: international_records((r for r in entries if r['discipline'] == discipline), scope)
                for scope, entries in international.items()},
             'placingStats': placing_stats(archive_rows, discipline)}
         index[discipline] = asset('analytics', analytics)
