@@ -3378,6 +3378,17 @@
     }
   },
   "I76b735625e6702": {
+    "0": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 160,
+      "observation": "351秒站稳，约357秒蹲至髋低于膝顶，连续起立并锁膝，站定后回架。",
+      "source": "https://www.youtube.com/watch?v=kBDvHXTGVXA&t=351s"
+    },
     "1": {
       "judges": [
         "W",
