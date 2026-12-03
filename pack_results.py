@@ -320,8 +320,10 @@ def profile_judging(row, decisions):
         if not re.fullmatch(r'[0-8]', slot):
             raise ValueError('Invalid attempt index for ' + row['record_id'])
         loads = row.get('attempts', [])
-        if (row['meet_type'] != 'international' or row.get('team', '').lower() not in CHINA
-                or not loads or loads[int(slot)] != decision['kg'] or not decision['kg']):
+        international = row['meet_type'] == 'international' and row.get('team', '').lower() in CHINA
+        athlete_report = row['meet_type'] == 'domestic' and decision.get('reported_by') == row['athlete_id']
+        if (not (international or athlete_report) or not loads
+                or loads[int(slot)] != decision['kg'] or not decision['kg']):
             raise ValueError('Referee decision does not match attempted lift: ' + row['record_id'])
         judges = decision.get('judges')
         jury = decision.get('jury')
