@@ -329,11 +329,15 @@ def profile_judging(row, decisions):
         judges = decision.get('judges')
         jury = decision.get('jury')
         if judges is not None:
-            if (not isinstance(judges, list) or len(judges) != 3 or any(
-                    not isinstance(j, str) or (j not in ('W', 'F') and
-                    (not re.fullmatch(r'[RBY]{1,3}', j) or len(set(j)) != len(j))) for j in judges)):
+            if (not isinstance(judges, list) or len(judges) != 3 or not any(judges)
+                    or any(j is not None and (not isinstance(j, str) or
+                           (j not in ('W', 'F') and (not re.fullmatch(r'[RBY]{1,3}', j)
+                            or len(set(j)) != len(j)))) for j in judges)):
                 raise ValueError('Invalid referee decisions for ' + row['record_id'])
-            if not jury and (judges.count('W') >= 2) != (decision['kg'] > 0) and not decision.get('final_source'):
+            white = judges.count('W')
+            unknown = judges.count(None)
+            possible = white + unknown >= 2 if decision['kg'] > 0 else white <= 1
+            if not possible and not (jury or decision.get('final_source')):
                 raise ValueError('Referee majority conflicts with result: ' + row['record_id'])
         if jury and (jury != ('good' if decision['kg'] > 0 else 'no') or not decision.get('jury_source')):
             raise ValueError('Invalid jury decision for ' + row['record_id'])

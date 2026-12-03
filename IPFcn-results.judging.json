@@ -652,6 +652,15 @@
     }
   },
   "I19c09454602047": {
+    "2": {
+      "judges": [
+        null,
+        null,
+        "W"
+      ],
+      "kg": 225,
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=4236s"
+    },
     "7": {
       "kg": -250,
       "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=12112s",
@@ -733,6 +742,36 @@
       "kg": -220,
       "source": "https://www.youtube.com/watch?v=4P_MqJD0bWs&t=2395s"
     },
+    "1": {
+      "judges": [
+        "W",
+        "R",
+        "R"
+      ],
+      "kg": -235,
+      "source": "https://www.youtube.com/watch?v=4P_MqJD0bWs&t=3100s"
+    },
+    "2": {
+      "final_source": "https://goodlift.info/onecompetition_dtl.php?cid=1162&lid=0",
+      "judges": [
+        "R",
+        "W",
+        "R"
+      ],
+      "jury": "good",
+      "jury_source": "https://www.youtube.com/watch?v=4P_MqJD0bWs&t=3836s",
+      "kg": 237.5,
+      "source": "https://www.youtube.com/watch?v=4P_MqJD0bWs&t=3815s"
+    },
+    "3": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 155,
+      "source": "https://www.youtube.com/watch?v=4P_MqJD0bWs&t=6838s"
+    },
     "6": {
       "judges": [
         "W",
@@ -741,6 +780,15 @@
       ],
       "kg": 225,
       "source": "https://www.youtube.com/watch?v=4P_MqJD0bWs&t=9767s"
+    },
+    "7": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 242.5,
+      "source": "https://www.youtube.com/watch?v=4P_MqJD0bWs&t=10391s"
     },
     "8": {
       "judges": [
@@ -1300,6 +1348,18 @@
       "source": "https://www.youtube.com/watch?v=QTiaH6CBxM0&t=16205s"
     }
   },
+  "I3e9d2093022770": {
+    "6": {
+      "judges": [
+        "W",
+        null,
+        null
+      ],
+      "kg": 130,
+      "observed_at": 8846.15,
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=8845s"
+    }
+  },
   "I48db844426d4d6": {
     "0": {
       "judges": [
@@ -1511,6 +1571,24 @@
       ],
       "kg": 125,
       "source": "https://www.youtube.com/watch?v=XC_U0r09StI&t=4142s"
+    },
+    "5": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 135,
+      "source": "https://www.youtube.com/watch?v=XC_U0r09StI&t=4698s"
+    },
+    "6": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 210,
+      "source": "https://www.youtube.com/watch?v=XC_U0r09StI&t=6364s"
     }
   },
   "I5072096354ef3c": {
@@ -1680,6 +1758,15 @@
     }
   },
   "I54043861a38dd0": {
+    "0": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 190,
+      "source": "https://www.youtube.com/watch?v=29ZQMO_TYhE&t=3629s"
+    },
     "1": {
       "judges": [
         "W",
@@ -1688,6 +1775,15 @@
       ],
       "kg": -200,
       "source": "https://www.youtube.com/watch?v=29ZQMO_TYhE&t=4638s"
+    },
+    "2": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 200,
+      "source": "https://www.youtube.com/watch?v=29ZQMO_TYhE&t=5679s"
     },
     "3": {
       "judges": [
@@ -1715,6 +1811,15 @@
       ],
       "kg": 205,
       "source": "https://www.youtube.com/watch?v=29ZQMO_TYhE&t=17198s"
+    },
+    "7": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 215,
+      "source": "https://www.youtube.com/watch?v=29ZQMO_TYhE&t=17959s"
     },
     "8": {
       "judges": [
@@ -1810,6 +1915,29 @@
       "kg": 115,
       "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=778s"
     },
+    "1": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 125,
+      "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=1710s"
+    },
+    "2": {
+      "kg": -135,
+      "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=2687s",
+      "status": "timed_out"
+    },
+    "3": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 200,
+      "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=5665s"
+    },
     "4": {
       "judges": [
         "Y",
@@ -1818,6 +1946,24 @@
       ],
       "kg": -211,
       "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=6505s"
+    },
+    "5": {
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -211,
+      "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=7351s"
+    },
+    "6": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 175,
+      "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=8602s"
     },
     "7": {
       "judges": [
@@ -2023,6 +2169,15 @@
       "kg": 295,
       "source": "https://www.youtube.com/watch?v=XC_U0r09StI&t=1238s"
     },
+    "2": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 307.5,
+      "source": "https://www.youtube.com/watch?v=XC_U0r09StI&t=1874s"
+    },
     "3": {
       "judges": [
         "W",
@@ -2032,6 +2187,24 @@
       "kg": -165,
       "source": "https://www.youtube.com/watch?v=XC_U0r09StI&t=3698s"
     },
+    "4": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 170,
+      "source": "https://www.youtube.com/watch?v=XC_U0r09StI&t=4197s"
+    },
+    "5": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 175,
+      "source": "https://www.youtube.com/watch?v=XC_U0r09StI&t=4818s"
+    },
     "6": {
       "judges": [
         "W",
@@ -2040,6 +2213,15 @@
       ],
       "kg": 275,
       "source": "https://www.youtube.com/watch?v=XC_U0r09StI&t=6541s"
+    },
+    "8": {
+      "judges": [
+        "W",
+        "R",
+        "W"
+      ],
+      "kg": 312.5,
+      "source": "https://www.youtube.com/watch?v=XC_U0r09StI&t=6845s"
     }
   },
   "I68c56166c8e5c1": {
@@ -2126,6 +2308,15 @@
     }
   },
   "I68d2b2d1284f73": {
+    "0": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 200,
+      "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=918s"
+    },
     "1": {
       "judges": [
         "W",
@@ -2143,6 +2334,15 @@
       ],
       "kg": -222.5,
       "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=2927s"
+    },
+    "3": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 140,
+      "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=5122s"
     },
     "4": {
       "judges": [
@@ -2271,6 +2471,17 @@
       ],
       "kg": 180,
       "source": "https://www.youtube.com/watch?v=gdQ-TA7OneI&t=13966s"
+    }
+  },
+  "I6c047365d25593": {
+    "6": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 190,
+      "source": "https://www.youtube.com/watch?v=rNExfOnODlA&t=7991s"
     }
   },
   "I6eb1b4ce0d02de": {
@@ -3327,6 +3538,15 @@
       "kg": 120,
       "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=838s"
     },
+    "1": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 160,
+      "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=1770s"
+    },
     "2": {
       "judges": [
         "W",
@@ -3353,6 +3573,15 @@
       ],
       "kg": 170,
       "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=6310s"
+    },
+    "5": {
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -185,
+      "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=7160s"
     },
     "6": {
       "judges": [
@@ -3614,6 +3843,28 @@
       ],
       "kg": 262.5,
       "source": "https://www.youtube.com/watch?v=8iY_cY0Ew7o&t=8008s"
+    }
+  },
+  "Ia0d8045fd0c4c5": {
+    "7": {
+      "judges": [
+        "W",
+        "W",
+        null
+      ],
+      "kg": 187.5,
+      "observed_at": 7931.02,
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=7930s"
+    },
+    "8": {
+      "judges": [
+        "W",
+        "W",
+        null
+      ],
+      "kg": 192.5,
+      "observed_at": 8620.06,
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=8619s"
     }
   },
   "Ia1116df6a1d313": {
@@ -4573,6 +4824,15 @@
       "kg": 92.5,
       "source": "https://www.youtube.com/watch?v=838Vu20nOuk&t=6019s"
     },
+    "6": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 187.5,
+      "source": "https://www.youtube.com/watch?v=838Vu20nOuk&t=8017s"
+    },
     "7": {
       "judges": [
         "W",
@@ -4581,6 +4841,15 @@
       ],
       "kg": 200,
       "source": "https://www.youtube.com/watch?v=838Vu20nOuk&t=8811s"
+    },
+    "8": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 208,
+      "source": "https://www.youtube.com/watch?v=838Vu20nOuk&t=9724s"
     }
   },
   "Id0f47eed33efd3": {
@@ -5943,6 +6212,98 @@
       "source": "吴泽岳本人对2024年粤港澳大湾区邀请赛的逐把回忆"
     }
   },
+  "R0440": {
+    "0": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 200,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛蔡雍健逐把判定的回忆"
+    },
+    "1": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 215,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛蔡雍健逐把判定的回忆"
+    },
+    "2": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 217.5,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛蔡雍健逐把判定的回忆"
+    },
+    "3": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 110,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛蔡雍健逐把判定的回忆"
+    },
+    "4": {
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -120,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛蔡雍健逐把判定的回忆"
+    },
+    "5": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 120,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛蔡雍健逐把判定的回忆"
+    },
+    "6": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 210,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛蔡雍健逐把判定的回忆"
+    },
+    "7": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 222.5,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛蔡雍健逐把判定的回忆"
+    },
+    "8": {
+      "judges": [
+        "R",
+        "W",
+        "R"
+      ],
+      "kg": -232.5,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛蔡雍健逐把判定的回忆"
+    }
+  },
   "R0453": {
     "0": {
       "judges": [
@@ -6033,6 +6394,98 @@
       "kg": -250,
       "reported_by": "opl:ea-215562790123731",
       "source": "吴泽岳对2024年粤港澳大湾区邀请赛林子睿逐把判定的回忆"
+    }
+  },
+  "R0455": {
+    "0": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 177.5,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛陈茂铙逐把判定的回忆"
+    },
+    "1": {
+      "judges": [
+        "W",
+        "W",
+        "R"
+      ],
+      "kg": 185,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛陈茂铙逐把判定的回忆"
+    },
+    "2": {
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -190,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛陈茂铙逐把判定的回忆"
+    },
+    "3": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 138.5,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛陈茂铙逐把判定的回忆"
+    },
+    "4": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 140,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛陈茂铙逐把判定的回忆"
+    },
+    "5": {
+      "judges": [
+        "R",
+        "R",
+        "R"
+      ],
+      "kg": -150,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛陈茂铙逐把判定的回忆"
+    },
+    "6": {
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -170,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛陈茂铙逐把判定的回忆"
+    },
+    "7": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 170,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛陈茂铙逐把判定的回忆"
+    },
+    "8": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 205,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2024年粤港澳大湾区邀请赛陈茂铙逐把判定的回忆"
     }
   },
   "R0686": {
