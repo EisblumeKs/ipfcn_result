@@ -1,4 +1,38 @@
 {
+  "B-CN-03fbbdb0e489de": {
+    "3": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 175,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对郭智贤2026年IPFcn全国锦标赛卧推单项逐把判定的回忆"
+    },
+    "4": {
+      "judges": [
+        "W",
+        "B",
+        "W"
+      ],
+      "jury": "no",
+      "jury_source": "吴泽岳对郭智贤2026年IPFcn全国锦标赛卧推单项逐把判定的回忆",
+      "kg": -190,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对郭智贤2026年IPFcn全国锦标赛卧推单项逐把判定的回忆"
+    },
+    "5": {
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -192.5,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对郭智贤2026年IPFcn全国锦标赛卧推单项逐把判定的回忆"
+    }
+  },
   "B1085-23373": {
     "3": {
       "judges": [
@@ -1859,6 +1893,15 @@
       "kg": -155,
       "source": "https://www.youtube.com/watch?v=hBZ8ez3v_G4&t=5164s"
     },
+    "3": {
+      "judges": [
+        "W",
+        null,
+        null
+      ],
+      "kg": 85,
+      "source": "https://www.youtube.com/watch?v=hBZ8ez3v_G4&t=9830s"
+    },
     "4": {
       "judges": [
         "Y",
@@ -1922,7 +1965,7 @@
         "W"
       ],
       "kg": 125,
-      "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=1710s"
+      "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=1715s"
     },
     "2": {
       "kg": -135,
@@ -2315,7 +2358,7 @@
         "W"
       ],
       "kg": 200,
-      "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=918s"
+      "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=921s"
     },
     "1": {
       "judges": [
@@ -3545,7 +3588,7 @@
         "W"
       ],
       "kg": 160,
-      "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=1770s"
+      "source": "https://www.youtube.com/watch?v=pH4gStNc2A8&t=1776s"
     },
     "2": {
       "judges": [
@@ -4193,6 +4236,32 @@
       ],
       "kg": 160,
       "source": "https://www.youtube.com/watch?v=gdQ-TA7OneI&t=13637s"
+    }
+  },
+  "Ib124a31e4384e5": {
+    "7": {
+      "alternate_observed_at": 7641.5,
+      "alternate_source": "https://www.youtube.com/watch?v=zLP6l1lMDgk&t=7641s",
+      "judges": [
+        null,
+        null,
+        "W"
+      ],
+      "kg": 177.5,
+      "observed_at": 7637.88,
+      "source": "https://www.youtube.com/watch?v=OMYdHtH5v1A&t=7637s"
+    },
+    "8": {
+      "alternate_observed_at": 8208.92,
+      "alternate_source": "https://www.youtube.com/watch?v=zLP6l1lMDgk&t=8208s",
+      "judges": [
+        null,
+        null,
+        "W"
+      ],
+      "kg": 180,
+      "observed_at": 8205.29,
+      "source": "https://www.youtube.com/watch?v=OMYdHtH5v1A&t=8205s"
     }
   },
   "Ib3e7f88d17d21b": {
@@ -6449,9 +6518,9 @@
     },
     "5": {
       "judges": [
-        "R",
-        "R",
-        "R"
+        "Y",
+        "Y",
+        "Y"
       ],
       "kg": -150,
       "reported_by": "opl:ea-215562790123731",
@@ -6580,6 +6649,190 @@
       "kg": 262.5,
       "reported_by": "opl:ea-215562790123731",
       "source": "吴泽岳本人对2025年全国锦标赛的逐把回忆"
+    }
+  },
+  "ipfcn-nationals-2021-D1-47": {
+    "0": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 170,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林子睿逐把判定的回忆"
+    },
+    "1": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 182.5,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林子睿逐把判定的回忆"
+    },
+    "2": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 192.5,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林子睿逐把判定的回忆"
+    },
+    "3": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 97.5,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林子睿逐把判定的回忆"
+    },
+    "4": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 102.5,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林子睿逐把判定的回忆"
+    },
+    "5": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 107.5,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林子睿逐把判定的回忆"
+    },
+    "6": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 185,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林子睿逐把判定的回忆"
+    },
+    "7": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 205,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林子睿逐把判定的回忆"
+    },
+    "8": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 220,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林子睿逐把判定的回忆"
+    }
+  },
+  "ipfcn-nationals-2021-D2-17": {
+    "0": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 200,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林倬尧逐把判定的回忆"
+    },
+    "1": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 215,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林倬尧逐把判定的回忆"
+    },
+    "2": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 222.5,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林倬尧逐把判定的回忆"
+    },
+    "3": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 100,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林倬尧逐把判定的回忆"
+    },
+    "4": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 115,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林倬尧逐把判定的回忆"
+    },
+    "5": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 120,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林倬尧逐把判定的回忆"
+    },
+    "6": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 200,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林倬尧逐把判定的回忆"
+    },
+    "7": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 230,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林倬尧逐把判定的回忆"
+    },
+    "8": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 240,
+      "reported_by": "opl:ea-215562790123731",
+      "source": "吴泽岳对2021年IPFcn全国锦标（精英）赛林倬尧逐把判定的回忆"
     }
   }
 }
