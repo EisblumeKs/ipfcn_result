@@ -148,7 +148,7 @@ function createResultStore(catalog) {
     search: () => read(assets.search)};
 }
 </script>
-  <script id="site-app" defer src="static/app-8579cacd06ee7f5b31ff363b.js" data-charts="static/charts-36bca73f03dc786d949d9c40.js" data-probe="static/chart-probe-561412ab085d78ff1c017c31.js"></script>
+  <script id="site-app" defer src="static/app-d7e825fb364f71bc78e9e3e1.js" data-charts="static/charts-36bca73f03dc786d949d9c40.js" data-probe="static/chart-probe-561412ab085d78ff1c017c31.js"></script>
   <script>
     window.IPFcnCatalog = JSON.parse(document.getElementById('catalog').textContent);
     window.IPFcnData = createResultStore(window.IPFcnCatalog);
@@ -349,6 +349,16 @@ function createResultStore(catalog) {
     <footer>
       <p class="zh-footer" lang="zh-CN">国内成绩收录自 2020 年 IPFcn 成立以来 B 级（区域赛）及以上赛事的经典力量举三项和卧推举单项。国际成绩收录自 2017 年起中国代表队参加的亚洲力量举联合会（APF）和国际力量举联合会（IPF）赛事。国际赛单场成绩表涵盖各代表队，代表中国参赛的成绩计入总榜。比赛成绩以收录的赛事成绩表为准。级别名次采用原表名次，或按同组成绩计算。带叹号的姓名附有资料说明。</p>
       <p lang="en">Domestic results cover Classic Powerlifting and Classic Bench Press at IPFcn Grade B (regional) meets and above since IPFcn was established in 2020. International results cover Asian Powerlifting Federation (APF) and International Powerlifting Federation (IPF) meets attended by Team China from 2017 onward. International meet results include all teams. Performances for Team China count toward the overall rankings. Results follow the meet scoresheets. Class placings come from the scoresheets or are calculated from results in the same class. An exclamation mark beside a name indicates a source note.</p>
+      <section id="referee-guide" aria-labelledby="referee-guide-title">
+        <p><strong id="referee-guide-title" data-i18n-en="Referee decisions">裁判判定</strong>　<span data-i18n-en="A white light is a good lift. A red light is a no lift. Each referee who gives a red light indicates the reason with a coloured card. Decisions are shown from left to right.">白灯表示该裁判判定试举成功，红灯表示判定失败。判红灯的裁判以色卡说明原因。三席判定按左、中、右排列。</span></p>
+        <details>
+          <summary data-i18n-en="Reasons for a no lift by card colour">三色判罚卡的判罚原因</summary>
+          <p><strong data-i18n-en="Red card (1)">红卡（1 号）</strong>　<span data-i18n-en="Squat: the upper thigh at the hip does not pass below the top of the knee.">深蹲时髋关节处的大腿上表面未低于膝顶。</span> <span data-i18n-en="Bench press: the bar misses the chest or abdomen, touches the belt, or either elbow’s underside stays above the top of its shoulder.">卧推时杠铃未触胸腹或触及腰带，或任一肘关节下缘未降至同侧肩关节上缘。</span> <span data-i18n-en="Deadlift: knees unlocked or body not erect at the finish. The front deltoids must finish behind the bar’s vertical plane.">硬拉结束时膝未锁定或未站直，三角肌前束应在杠铃垂直投影线后方。</span></p>
+          <p><strong data-i18n-en="Blue card (2)">蓝卡（2 号）</strong>　<span data-i18n-en="Squat: failure to stand erect with locked knees at either end, repeated bounce or recovery, or descent during ascent.">深蹲开始或结束时未直立锁膝，底部二次反弹、重复起身或上升中回落。</span> <span data-i18n-en="Bench press: elbows unlocked before the start signal or at completion, or the entire bar descends during the press.">卧推在开始口令前或推举结束时未锁肘，或推举中整根杠铃回落。</span> <span data-i18n-en="Deadlift: bar descends before lockout or rests on the thighs for support.">硬拉在终点前落杠，或用大腿支撑杠铃。</span></p>
+          <p><strong data-i18n-en="Yellow card (3)">黄卡（3 号）</strong>　<span data-i18n-en="All lifts: incomplete attempt, missed signal or other breach of the lift rules.">各项均包括动作未完成、违反口令或其他动作规定。</span> <span data-i18n-en="Squat also includes stepping, arm support on the legs, spotter assistance or dumping the bar.">深蹲还包括违规移步、肘或上臂抵腿借力、保护员助力或弃杠。</span> <span data-i18n-en="Bench press also includes heaving, sinking or torso thrust, loss of head, shoulder, buttock or foot contact, hands shifting sideways, feet touching the bench or its supports, or assistance from the rack or spotters.">卧推还包括停杠后借反弹、下沉或躯干上顶起杠，头、肩或臀离凳，手横移、脚违规离地或触凳架，以及借杠架或保护员助力。</span> <span data-i18n-en="Deadlift also includes early lowering, releasing the bar during descent or stepping before the down signal.">硬拉还包括提前下放、下放时双手未控杠或下放口令前违规移步。</span></p>
+          <p><a href="https://www.powerlifting.sport/fileadmin/ipf/data/rules/technical-rules/english/2026_IPF_Technical_Rulebook__effective_01_March_2026__v3.pdf#page=10" data-i18n-en="IPF Technical Rulebook, §§ 2.8–2.9 (March 2026)">《IPF 技术规则手册》第 2.8–2.9 节（2026 年 3 月）</a></p>
+        </details>
+      </section>
       <ul id="athlete-source-notes" class="athlete-source-notes" hidden></ul>
       <a class="data-download" href="./IPFcn-results.csv" download="IPFcn-results.csv"><span data-i18n-en="Download all results (CSV)">下载全部成绩</span> <small lang="en">DOWNLOAD CSV</small></a>
     </footer>

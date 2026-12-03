@@ -353,6 +353,8 @@ def profile_judging(row, decisions):
         if not (judges or jury or status or white_votes is not None) or not decision.get('source'):
             raise ValueError('Missing decision evidence for ' + row['record_id'])
         result[slot] = {k: decision[k] for k in ('judges', 'jury', 'status', 'white_votes') if k in decision}
+        if decision.get('basis') in ('observed_clean_lift', 'observed_incomplete_lift'):
+            result[slot]['reviewed_from_video'] = True
     return result
 
 

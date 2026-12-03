@@ -619,6 +619,18 @@
     }
   },
   "HKEXPO17-SBD-M-mao-chenyu": {
+    "2": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 380,
+      "observation": "380公斤画面可见下蹲过膝、连续起身。现场正面片段补足站直后持杠及回架。",
+      "replay_source": "https://video.sina.cn/sports/other/2017-08-24/detail-ifykkfas7040205.d.html",
+      "source": "https://www.youtube.com/watch?v=d4gsOZofBbY&t=25s"
+    },
     "5": {
       "judges": [
         "W",
@@ -799,14 +811,71 @@
     }
   },
   "I19c09454602047": {
-    "2": {
+    "0": {
+      "basis": "observed_clean_lift",
       "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 215,
+      "observation": "215公斤，正面3138.5秒及侧面3152秒附近可见底部，起身不中断，站稳后随口令节奏向架移动。",
+      "replay_source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=3149s",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=3136s"
+    },
+    "1": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 220,
+      "observation": "220公斤，正面3607秒紧接侧面回放，压到底部后独自起立，顶端稳定再回架。",
+      "replay_source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=3619s",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=3604s"
+    },
+    "2": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 225,
+      "observation": "225公斤，新增正面1080p原片4210–4217秒完整覆盖保持站立、髋部下至膝顶以下、连续起立至膝髋伸直。侧面可核独立站稳、再移步回架。右席白灯已由独立的末段灯屏确证，仅另两席按动作补足。",
+      "platform_source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=4236s",
+      "recorded_signals": [
         null,
         null,
         "W"
       ],
-      "kg": 225,
-      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=4236s"
+      "replay_source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=4227s",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=4210s"
+    },
+    "3": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 150,
+      "observation": "150公斤，正面见下降并停胸后推起，侧面可辨推到双臂伸直并保持，随后回架，保护员跟随但未帮抬。",
+      "replay_source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=7812s",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=7799s"
+    },
+    "4": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 155,
+      "observation": "155公斤，正面及侧面可辨降至胸前、停顿、持续上推至伸直后回架，杠铃未在推举中下落。",
+      "replay_source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=8273s",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=8259s"
     },
     "5": {
       "basis": "observed_incomplete_lift",
@@ -818,6 +887,18 @@
       "kg": -160,
       "observation": "卧推第三把。侧面镜头可见杠铃在胸前推起一段后停住、回落，双肘仍屈曲。约8747.0–8748.3秒两端保护员托住杠铃，一同抬回架。",
       "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=8745s"
+    },
+    "6": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 247.5,
+      "observation": "247.5公斤，侧面能看见从地面起杠到髋膝伸展、肩部站正并保持，再双手跟随杠铃落地。",
+      "replay_source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=11701s",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=11689s"
     },
     "7": {
       "kg": -250,
@@ -929,6 +1010,17 @@
       ],
       "kg": 155,
       "source": "https://www.youtube.com/watch?v=4P_MqJD0bWs&t=6838s"
+    },
+    "4": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 165,
+      "observation": "侧机位7383至7385秒可见伸臂持杠、下降，7386至7387秒胸前保持静止。7388秒连续推至双臂伸直，顶端稳定到7389秒，镜头转正面时回架。现场已宣布成功。",
+      "source": "https://www.youtube.com/watch?v=4P_MqJD0bWs&t=7383s"
     },
     "6": {
       "judges": [
@@ -1515,15 +1607,99 @@
     }
   },
   "I3e9d2093022770": {
-    "6": {
+    "0": {
+      "basis": "observed_clean_lift",
       "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 105,
+      "observation": "正面见站定后下蹲，约1387.7秒到最低位。髋膝连续伸展至站稳后才向架前跨步，两侧保护员未协助起身。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=1385s"
+    },
+    "1": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 117.5,
+      "observation": "侧面见先站稳，1967秒附近下至低位，随即连续起身，伸膝站稳后才向架前移动。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=1965s"
+    },
+    "2": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 125,
+      "observation": "侧面见杠铃下降到低位，约2424秒由下转上，顺利站直并在顶端稳定后回架。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=2420s"
+    },
+    "3": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 37.5,
+      "observation": "正面见伸臂稳定后杠铃下降、在低点停留，再推至两肘伸直。运动员保持顶端后回架才起身。",
+      "source": "https://www.youtube.com/watch?v=npTD_7NnkrY&t=6050s"
+    },
+    "4": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 42.5,
+      "observation": "侧面见42.5公斤下放至胸部，停稳后由低位连续推至伸臂稳定，脚在动作中位置固定。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=5614s"
+    },
+    "5": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 45,
+      "observation": "正面见杠铃下行到底后停留，运动员平稳推至伸臂位置，保持后回架坐起。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=5948s"
+    },
+    "6": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 130,
+      "observation": "130公斤起杠过程中运动员站位固定，杠铃连续越膝，在顶端挺身伸膝后双手握杠放回。已有画面实证左席白灯。",
+      "platform_source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=8845s",
+      "recorded_signals": [
         "W",
         null,
         null
       ],
-      "kg": 130,
-      "observed_at": 8846.15,
-      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=8845s"
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=8839s"
+    },
+    "7": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 140,
+      "observation": "侧面可见140公斤杠铃离地后持续上行，过膝后挺身，9230–9231秒站直持杠，随后两手随杠落地。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=9227s"
     },
     "8": {
       "basis": "reported",
@@ -1535,6 +1711,116 @@
       "kg": -147.5,
       "source": "2026年白沙东亚暨东南亚经典力量举锦标赛判灯补录",
       "video": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=9654s"
+    }
+  },
+  "I48da2883c95f98": {
+    "0": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 175,
+      "observation": "175公斤，正面约500秒见下蹲到底，侧面可辨髋膝关系。一次站起，顶端稳定后回架，保护员随行。",
+      "replay_source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=508s",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=495s"
+    },
+    "1": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 185,
+      "observation": "185公斤，正面1233–1235秒与侧面1247–1249秒均可追踪到底、站起。双脚稳定，站定后上前回架。",
+      "replay_source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=1242s",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=1229s"
+    },
+    "2": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 195,
+      "observation": "195公斤，下蹲到底后起身经过慢点，侧面2017–2019秒无再下落，完整站直后回架。",
+      "replay_source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=2012s",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=2000s"
+    },
+    "3": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 107.5,
+      "observation": "107.5公斤，正面完整触胸后停顿，杠铃平稳推回，伸臂保持到回架；侧面未见保护员在推举中协助。",
+      "replay_source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=5260s",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=5246s"
+    },
+    "4": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 122.5,
+      "observation": "122.5公斤，正面可见双臂开始并结束伸直，杠铃到胸前短暂停住后推起；侧面补看了推起与回架。",
+      "replay_source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=6193s",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=6179s"
+    },
+    "5": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 127.5,
+      "observation": "127.5公斤，杠铃在胸前停住，两臂推起至伸直并保持后回架。近侧保护员在杠片外跟随，未见借力。",
+      "replay_source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=6916s",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=6903s"
+    },
+    "6": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 165,
+      "observation": "165公斤，正侧面都能追踪从地面起杠、伸膝伸髋、持杠站定，再双手控制杠铃着地。",
+      "replay_source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=9395s",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=9383s"
+    },
+    "7": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 175,
+      "observation": "175公斤，杠铃连续上升，侧面9990–9992秒膝髋伸展后保持，随后双手随杠下放，在此之前未见移动双脚。",
+      "replay_source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=9986s",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=9976s"
+    },
+    "8": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 182.5,
+      "observation": "182.5公斤，侧面10636–10640秒可见膝上继续伸髋与稳定直立，随后受控回到地面。",
+      "replay_source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=10630s",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=10618s"
     }
   },
   "I48db844426d4d6": {
@@ -1704,6 +1990,28 @@
     }
   },
   "I4caa46fc013da1": {
+    "0": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 182.5,
+      "observation": "侧面见182.5公斤下蹲到底，随后约97–98秒连续起身，站直稳定后才回架。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=94s"
+    },
+    "1": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 192.5,
+      "observation": "侧面见192.5公斤下降到底，起身中段速度减慢，杠铃没有明显再次下沉，伸膝站直后回架。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=647s"
+    },
     "2": {
       "basis": "observed_incomplete_lift",
       "judges": [
@@ -1714,6 +2022,62 @@
       "kg": -197.5,
       "observation": "下蹲到底后略升又下沉，由保护员接杠。",
       "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=1296s"
+    },
+    "3": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 97.5,
+      "observation": "侧面回放显示由胸前推至伸臂稳定后回架。本人同场复盘在正面画面标明97.5公斤，624–629秒清楚显示下放、胸前停顿和双肘伸直。",
+      "replay_source": "https://www.bilibili.com/video/BV1HLDqBvEaZ/?t=622",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=3874s"
+    },
+    "4": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 102.5,
+      "observation": "侧面见杠铃由伸臂位下降，至胸部停稳后向上推出，顶端伸臂保持。较大起桥从开始即有，脚的位置稳定。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=4494s"
+    },
+    "5": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 105,
+      "observation": "正面见两肘屈曲，5152–5153秒在胸前停杠，之后连续上推，伸肘后顶端稳定并回架；双侧保护员未接触举起过程中的杠铃。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=5150s"
+    },
+    "6": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 160,
+      "observation": "160公斤杠铃从静止离地，约7297秒完成伸膝、髋肩直立并保持。随后弯髋，两手随杠回到台面。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=7295s"
+    },
+    "7": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 167.5,
+      "observation": "167.5公斤从地面直接拉过膝，7848秒附近可见挺身伸膝持杠，随后两手随杠下放。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=7845s"
     },
     "8": {
       "basis": "observed_incomplete_lift",
@@ -2061,13 +2425,21 @@
       "source": "https://www.youtube.com/watch?v=hBZ8ez3v_G4&t=5164s"
     },
     "3": {
+      "basis": "observed_clean_lift",
       "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 85,
+      "observation": "9819秒两侧保护员均退手。9820至9822秒杠铃下降，在胸前停住，随后连续推起，9823.5秒双臂伸直，稳定后回架。9830秒另可看到侧裁白旗。",
+      "platform_source": "https://www.youtube.com/watch?v=hBZ8ez3v_G4&t=9830s",
+      "recorded_signals": [
         "W",
         null,
         null
       ],
-      "kg": 85,
-      "source": "https://www.youtube.com/watch?v=hBZ8ez3v_G4&t=9830s"
+      "source": "https://www.youtube.com/watch?v=hBZ8ez3v_G4&t=9818s"
     },
     "4": {
       "judges": [
@@ -2684,6 +3056,54 @@
     }
   },
   "I6c047365d25593": {
+    "0": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 190,
+      "observation": "190公斤，正面可观察下蹲到底、起立；侧面可见髋膝位置与双脚，站直保持后上前回架。",
+      "replay_source": "https://www.youtube.com/watch?v=rNExfOnODlA&t=747s",
+      "source": "https://www.youtube.com/watch?v=rNExfOnODlA&t=734s"
+    },
+    "1": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 205,
+      "observation": "205公斤，正面1608秒见到底，起身较慢但持续上行。站稳后回架，正面及侧面均未见保护员带起杠铃。",
+      "replay_source": "https://www.youtube.com/watch?v=rNExfOnODlA&t=1621s",
+      "source": "https://www.youtube.com/watch?v=rNExfOnODlA&t=1606s"
+    },
+    "3": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 130,
+      "observation": "130公斤，侧面可见杠铃下降、停在胸前再推至伸臂，运动员保持后回架；两侧保护员未在上升途中托举。",
+      "replay_source": "https://www.youtube.com/watch?v=rNExfOnODlA&t=4526s",
+      "source": "https://www.youtube.com/watch?v=rNExfOnODlA&t=4513s"
+    },
+    "4": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 140,
+      "observation": "140公斤，胸前停住后连续推起，正面和侧面能对齐顶端伸臂与回架，未见二次下沉或替举。",
+      "replay_source": "https://www.youtube.com/watch?v=rNExfOnODlA&t=5293s",
+      "source": "https://www.youtube.com/watch?v=rNExfOnODlA&t=5279s"
+    },
     "5": {
       "basis": "observed_incomplete_lift",
       "judges": [
@@ -2703,6 +3123,29 @@
       ],
       "kg": 190,
       "source": "https://www.youtube.com/watch?v=rNExfOnODlA&t=7991s"
+    },
+    "7": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 205,
+      "observation": "205公斤，正面8701–8705秒及侧面8714–8720秒，杠铃离地后连续升至膝髋伸展，持杠后双手随杠回落。",
+      "replay_source": "https://www.youtube.com/watch?v=rNExfOnODlA&t=8711s",
+      "source": "https://www.youtube.com/watch?v=rNExfOnODlA&t=8698s"
+    },
+    "8": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 215,
+      "observation": "215公斤，正面9435–9441秒连续可见起杠、通过膝盖、站稳并持住、双手随杠返地。虽无侧面回放，正面完整覆盖动作。",
+      "source": "https://www.youtube.com/watch?v=rNExfOnODlA&t=9431s"
     }
   },
   "I6eb1b4ce0d02de": {
@@ -4067,6 +4510,28 @@
     }
   },
   "Ia0d8045fd0c4c5": {
+    "0": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 145,
+      "observation": "正面下蹲至髋低于膝顶，起身站稳后回架。",
+      "source": "https://www.youtube.com/watch?v=npTD_7NnkrY&t=770s"
+    },
+    "1": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 155,
+      "observation": "正侧角度可见下蹲后持续起身并站稳。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=551s"
+    },
     "2": {
       "basis": "observed_incomplete_lift",
       "judges": [
@@ -4078,25 +4543,83 @@
       "observation": "深蹲在底部停住，保护员托杠扶起。",
       "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=1218s"
     },
-    "7": {
+    "3": {
+      "basis": "observed_clean_lift",
       "judges": [
         "W",
         "W",
-        null
+        "W"
+      ],
+      "kg": 82.5,
+      "observation": "停胸后完成推举，双臂伸直回架。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=3728s"
+    },
+    "4": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 87.5,
+      "observation": "触胸停顿后推起至锁定，随后回架。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=4405s"
+    },
+    "5": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 90,
+      "observation": "正面资料卡为黄芷茵90公斤，侧面回放可见停胸、推起并回架。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=5072s"
+    },
+    "6": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 175,
+      "observation": "从地面连续拉至直立，双手随杠下放。",
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=7355s"
+    },
+    "7": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
       ],
       "kg": 187.5,
-      "observed_at": 7931.02,
-      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=7930s"
-    },
-    "8": {
-      "judges": [
+      "observation": "杠铃越膝后髋膝伸展，站定再下放。",
+      "platform_source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=7930s",
+      "recorded_signals": [
         "W",
         "W",
         null
       ],
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=7913s"
+    },
+    "8": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
       "kg": 192.5,
-      "observed_at": 8620.06,
-      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=8619s"
+      "observation": "完整起拉至直立，站定后控制下放。",
+      "platform_source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=8619s",
+      "recorded_signals": [
+        "W",
+        "W",
+        null
+      ],
+      "source": "https://www.youtube.com/watch?v=G0CbYXchYfw&t=8608s"
     }
   },
   "Ia1116df6a1d313": {
@@ -4428,29 +4951,116 @@
     }
   },
   "Ib124a31e4384e5": {
-    "7": {
-      "alternate_observed_at": 7641.5,
-      "alternate_source": "https://www.youtube.com/watch?v=zLP6l1lMDgk&t=7641s",
+    "0": {
+      "basis": "observed_clean_lift",
       "judges": [
-        null,
-        null,
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 130,
+      "observation": "侧面见站稳后下蹲，826秒左右到最低点，杠铃随髋膝连续上升至抬头站直，身体稳定后回架。",
+      "source": "https://www.youtube.com/watch?v=OMYdHtH5v1A&t=824s"
+    },
+    "1": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 137.5,
+      "observation": "1510秒左右开始下蹲，到底后杠位持续上升，动作后半段较慢，站直稳定后向前回架。",
+      "source": "https://www.youtube.com/watch?v=OMYdHtH5v1A&t=1509s"
+    },
+    "2": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 140,
+      "observation": "侧面见充分屈髋膝，2162秒附近到底；起身速度较慢，杠铃持续上移，至站直后才回架。",
+      "source": "https://www.youtube.com/watch?v=OMYdHtH5v1A&t=2160s"
+    },
+    "3": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 85,
+      "observation": "杠铃由伸臂位降至胸部停稳再推起，保护员随杠移动，推起全程可见独立完成；脚在垫块上稳定。",
+      "source": "https://www.youtube.com/watch?v=OMYdHtH5v1A&t=4067s"
+    },
+    "4": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 90,
+      "observation": "杠铃降至胸部，停顿后持续上行，运动员保持在凳面上，脚跟稳定，至伸臂后回架。",
+      "source": "https://www.youtube.com/watch?v=OMYdHtH5v1A&t=4702s"
+    },
+    "5": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 92.5,
+      "observation": "在胸前停杠后推起，较慢但持续上升并伸肘。约5372秒杠铃已在顶端向架后移，之后头部和足跟才开始改变位置。",
+      "source": "https://www.youtube.com/watch?v=OMYdHtH5v1A&t=5366s"
+    },
+    "6": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 170,
+      "observation": "侧面见从地面起拉，越过膝部后两膝伸直，顶端保持后两手握杠放回。",
+      "source": "https://www.youtube.com/watch?v=OMYdHtH5v1A&t=7093s"
+    },
+    "7": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
         "W"
       ],
       "kg": 177.5,
-      "observed_at": 7637.88,
-      "source": "https://www.youtube.com/watch?v=OMYdHtH5v1A&t=7637s"
-    },
-    "8": {
-      "alternate_observed_at": 8208.92,
-      "alternate_source": "https://www.youtube.com/watch?v=zLP6l1lMDgk&t=8208s",
-      "judges": [
+      "observation": "杠铃连续离地越膝，运动员挺身站直并持杠；7634秒之后双手随杠回到地面。已有画面实证右席白灯。",
+      "platform_source": "https://www.youtube.com/watch?v=OMYdHtH5v1A&t=7637s",
+      "recorded_signals": [
         null,
         null,
         "W"
       ],
+      "source": "https://www.youtube.com/watch?v=OMYdHtH5v1A&t=7629s"
+    },
+    "8": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
       "kg": 180,
-      "observed_at": 8205.29,
-      "source": "https://www.youtube.com/watch?v=OMYdHtH5v1A&t=8205s"
+      "observation": "从地面拉起，过膝后较慢但保持上行至躯干直立，顶端停稳后两手随杠回落。已有画面实证右席白灯。",
+      "platform_source": "https://www.youtube.com/watch?v=OMYdHtH5v1A&t=8205s",
+      "recorded_signals": [
+        null,
+        null,
+        "W"
+      ],
+      "source": "https://www.youtube.com/watch?v=OMYdHtH5v1A&t=8194s"
     }
   },
   "Ib3e7f88d17d21b": {
@@ -4489,6 +5099,18 @@
       ],
       "kg": 105,
       "source": "https://www.youtube.com/watch?v=PBWyywWUk58&t=4203s"
+    },
+    "4": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 107.5,
+      "observation": "4845秒握杠伸直，随后下降至胸前并停住。4849至4851秒连续推回，在顶端保持后移向架钩，未见保护员在上推过程中托举。两版同段画面一致。",
+      "replay_source": "https://www.youtube.com/watch?v=N3y7maDkIOs&t=4525s",
+      "source": "https://www.youtube.com/watch?v=PBWyywWUk58&t=4845s"
     },
     "5": {
       "judges": [
@@ -5362,10 +5984,98 @@
     }
   },
   "Ide49baf5cd4400": {
+    "0": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 225,
+      "observation": "下蹲深度与起身站稳可见，随后回架。",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=954s"
+    },
+    "1": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 240,
+      "observation": "侧面和现场录像可见髋部下至膝顶以下，站稳后回架。",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=1714s"
+    },
+    "2": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 250,
+      "observation": "最低点和连续起立至终点可见。",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=2546s"
+    },
+    "3": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 150,
+      "observation": "杠铃停胸后推至伸臂并回架。",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=5856s"
+    },
+    "4": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 160,
+      "observation": "触胸停顿后杠铃持续上升，伸肘完成。",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=6587s"
+    },
+    "5": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 170,
+      "observation": "比赛回放可见停胸、推起并回架。",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=7335s"
+    },
+    "6": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 272.5,
+      "observation": "杠铃自地面连续拉起，站稳后控制下放。",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=9801s"
+    },
     "7": {
       "kg": -275,
       "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=10405s",
       "status": "timed_out"
+    },
+    "8": {
+      "basis": "observed_clean_lift",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 310,
+      "observation": "现场和转播均可见起拉、站直锁定及下放。",
+      "source": "https://www.youtube.com/watch?v=lo8zNivr7ZM&t=11212s"
     }
   },
   "Ie287626bb2c660": {
