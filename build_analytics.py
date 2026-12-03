@@ -12,8 +12,8 @@ METRICS = {'B': ('bench',), 'SBD': ('squat', 'bench', 'deadlift', 'total')}
 RESULT_FIELDS = ('record_id', 'athlete_id', 'gender', 'name', 'name_en', 'has_profile',
                  'source_order', 'year', 'meet_date', 'meet_end_date', 'date_precision')
 MEET_FIELDS = ('meet_id', 'discipline', 'meet_name', 'meet_name_en', 'meet_start', 'meet_end')
-WORLD_EVENT = ('meet_id', 'meet_discipline', 'meet_name_zh', 'meet_name_en')
-WORLD_FIELDS = ('gender', 'class', 'age_group', 'discipline', 'metric', 'value', 'name', 'country', 'date', 'standard')
+INTERNATIONAL_EVENT = ('meet_id', 'meet_discipline', 'meet_name_zh', 'meet_name_en')
+INTERNATIONAL_FIELDS = ('gender', 'class', 'age_group', 'discipline', 'metric', 'value', 'name', 'country', 'date', 'standard')
 
 
 def class_for(row, youth):
@@ -217,23 +217,24 @@ def national_records(rows, metrics):
             'meetFields': MEET_FIELDS, 'meets': meets}
 
 
-def world_records(rows):
+def international_records(rows):
     events, sources, entries = {}, {}, []
     for row in rows:
-        event = tuple(row[k] for k in WORLD_EVENT)
+        event = tuple(row[k] for k in INTERNATIONAL_EVENT)
         event_index = events.setdefault(event, len(events))
         source_index = sources.setdefault(row['source'], len(sources))
         # Fail loudly on new input fields rather than silently dropping future source annotations.
-        if row.keys() != set(WORLD_EVENT) | set(WORLD_FIELDS) | {'source'}:
-            raise ValueError('Unexpected world record fields')
-        entries.append([event_index, source_index, *[row[k] for k in WORLD_FIELDS]])
-    return {'fields': WORLD_FIELDS, 'eventFields': WORLD_EVENT, 'events': list(events),
+        if row.keys() != set(INTERNATIONAL_EVENT) | set(INTERNATIONAL_FIELDS) | {'source'}:
+            raise ValueError('Unexpected international record fields')
+        entries.append([event_index, source_index, *[row[k] for k in INTERNATIONAL_FIELDS]])
+    return {'fields': INTERNATIONAL_FIELDS, 'eventFields': INTERNATIONAL_EVENT, 'events': list(events),
             'sources': list(sources), 'entries': entries}
 
 
 def build_analytics(ranking, asset, archive_rows):
     """Return discipline -> immutable index URL, using the packer's asset(kind, object)."""
-    world = json.loads(Path(__file__).with_name('world_records.json').read_text(encoding='utf-8'))
+    international = {scope: json.loads(Path(__file__).with_name(filename).read_text(encoding='utf-8'))
+                     for scope, filename in [('asia', 'asian_records.json'), ('world', 'world_records.json')]}
     index = {}
     for discipline, metrics in METRICS.items():
         rows = sorted((r for r in ranking[discipline] if r['rankings_eligible']
@@ -252,7 +253,8 @@ def build_analytics(ranking, asset, archive_rows):
             'classes': classes, 'all': sample(rows, metrics),
             'years': {str(year): asset('samples', sample(group, metrics)) for year, group in by_year.items()},
             'national': national_records(rows, metrics),
-            'world': world_records(r for r in world if r['discipline'] == discipline),
+            **{scope: international_records(r for r in entries if r['discipline'] == discipline)
+               for scope, entries in international.items()},
             'placingStats': placing_stats(archive_rows, discipline)}
         index[discipline] = asset('analytics', analytics)
     return index
