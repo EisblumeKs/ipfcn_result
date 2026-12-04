@@ -148,7 +148,7 @@ function createResultStore(catalog) {
     search: () => read(assets.search)};
 }
 </script>
-  <script id="site-app" defer src="static/app-6d7d81a7f5f7c79a6adc94ca.js" data-charts="static/charts-36bca73f03dc786d949d9c40.js" data-probe="static/chart-probe-561412ab085d78ff1c017c31.js"></script>
+  <script id="site-app" defer src="static/app-f593e06f106b0474c9e98f9b.js" data-charts="static/charts-36bca73f03dc786d949d9c40.js" data-probe="static/chart-probe-561412ab085d78ff1c017c31.js"></script>
   <script>
     window.IPFcnCatalog = JSON.parse(document.getElementById('catalog').textContent);
     window.IPFcnData = createResultStore(window.IPFcnCatalog);
@@ -178,7 +178,7 @@ function createResultStore(catalog) {
       }
     })();
   </script>
-  <link rel="stylesheet" href="static/site-ea2e9861b21df9f78a44978b.css">
+  <link rel="stylesheet" href="static/site-30d002d7213a1940432648d6.css">
   <script>
     (() => {
       const key = 'ipfcn_result.theme';
@@ -276,9 +276,10 @@ function createResultStore(catalog) {
           <div id="athlete-matches" role="region" aria-label="匹配的运动员与赛事" data-i18n-en-aria-label="Matching athletes and competitions" hidden></div>
           <span class="sr-only" id="search-status" role="status"></span>
         </div>
-        <label class="meet-picker meet-select-field" for="meet-select"><span class="field-name"><span data-i18n-en="Meet results">单场成绩</span> <small lang="en">MEET RESULTS</small></span>
-          <select id="meet-select"><option value="" data-i18n-en="Select a competition">选择赛事</option></select>
-        </label>
+        <details class="filter meet-select-field" id="meet-picker">
+          <summary id="meet-select"><span class="field-name"><span data-i18n-en="Meet results">单场成绩</span> <small lang="en">MEET RESULTS</small></span><span class="selection" data-i18n-en="Select a competition">选择赛事</span></summary>
+          <div class="options" id="meet-choices"></div>
+        </details>
       </div>
       <form class="filters" aria-label="排行榜筛选条件" data-i18n-en-aria-label="Ranking filters">
         <details class="filter" data-key="years"><summary><span class="field-name"><span data-i18n-en="Year">年份</span> <small lang="en">YEAR</small></span><span class="selection" data-i18n-en="All years">全部年份</span></summary><div class="options" role="group" aria-label="年份" data-i18n-en-aria-label="Year"></div></details>

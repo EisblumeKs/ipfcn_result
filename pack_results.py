@@ -459,7 +459,7 @@ def pack(csv_path, metadata, output):
             raise ValueError(f'Conflicting venue, dates, titles or federation for {mid}')
         meet={k:first[k] for k in MEET_FIELDS if k in first}
         details = metadata.get('meets', {}).get(mid, {})
-        for field in ('location', 'location_en'):
+        for field in ('location', 'location_en', 'broadcast'):
             if details.get(field):
                 meet[field] = details[field]
         meet['disciplines']=[d for d in DISCIPLINES if d in events]
