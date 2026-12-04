@@ -341,6 +341,10 @@ def profile_judging(row, decisions):
                 raise ValueError('Referee majority conflicts with result: ' + row['record_id'])
         if jury and (jury != ('good' if decision['kg'] > 0 else 'no') or not decision.get('jury_source')):
             raise ValueError('Invalid jury decision for ' + row['record_id'])
+        result_change = decision.get('scoreboard_change')
+        if result_change is not None and (jury or result_change != ('good' if decision['kg'] > 0 else 'no')
+                or not decision.get('initial_score_source') or not decision.get('final_source')):
+            raise ValueError('Invalid scoreboard reversal for ' + row['record_id'])
         white_votes = decision.get('white_votes')
         if white_votes is not None:
             if type(white_votes) is not int or white_votes not in (1, 2) or judges is not None:
@@ -352,7 +356,7 @@ def profile_judging(row, decisions):
             raise ValueError('Invalid attempt status for ' + row['record_id'])
         if not (judges or jury or status or white_votes is not None) or not decision.get('source'):
             raise ValueError('Missing decision evidence for ' + row['record_id'])
-        result[slot] = {k: decision[k] for k in ('judges', 'jury', 'status', 'white_votes') if k in decision}
+        result[slot] = {k: decision[k] for k in ('judges', 'jury', 'scoreboard_change', 'status', 'white_votes') if k in decision}
         if decision.get('basis') in ('observed_clean_lift', 'observed_incomplete_lift'):
             result[slot]['reviewed_from_video'] = True
     return result

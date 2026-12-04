@@ -459,6 +459,35 @@
       "source": "https://www.youtube.com/watch?v=yohRWG2yVu0&t=11987s"
     }
   },
+  "G1252-32483": {
+    "6": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 130,
+      "source": "https://www.youtube.com/watch?v=oh1RX5WpABw&t=660s"
+    },
+    "7": {
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -140,
+      "source": "https://www.youtube.com/watch?v=oh1RX5WpABw&t=1159s"
+    },
+    "8": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 140,
+      "source": "https://www.youtube.com/watch?v=oh1RX5WpABw&t=1643s"
+    }
+  },
   "G1252-32501": {
     "0": {
       "judges": [
@@ -544,6 +573,175 @@
       "source": "https://www.youtube.com/watch?v=BPmQOxDP4ks&t=7589s"
     }
   },
+  "G1253-21297": {
+    "0": {
+      "judges": [
+        "R",
+        "R",
+        "W"
+      ],
+      "kg": -230,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=4467s"
+    },
+    "1": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 240,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=5540s"
+    },
+    "2": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 250,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=6573s"
+    },
+    "3": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 160,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=11852s"
+    },
+    "4": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 170,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=12773s"
+    },
+    "5": {
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -175,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=13723s"
+    },
+    "6": {
+      "judges": [
+        "B",
+        "W",
+        "W"
+      ],
+      "kg": 280,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=18125s"
+    },
+    "7": {
+      "final_source": "https://www.youtube.com/watch?v=Zl2TzshPHw8&t=19240s",
+      "initial_score_source": "https://www.youtube.com/watch?v=Zl2TzshPHw8&t=19230s",
+      "judges": [
+        "W",
+        "W",
+        "B"
+      ],
+      "kg": -300,
+      "scoreboard_change": "no",
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=19133s"
+    },
+    "8": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 300,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=20084s"
+    }
+  },
+  "G1253-32427": {
+    "0": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 225,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=4418s"
+    },
+    "1": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 240,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=5485s"
+    },
+    "2": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 250,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=6512s"
+    },
+    "3": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 135,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=11574s"
+    },
+    "4": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 145,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=12456s"
+    },
+    "5": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 150,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=13414s"
+    },
+    "6": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 225,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=17657s"
+    },
+    "7": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 240,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=18493s"
+    },
+    "8": {
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -250,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=19561s"
+    }
+  },
   "G1253-32429": {
     "0": {
       "judges": [
@@ -616,6 +814,93 @@
       ],
       "kg": 240,
       "source": "https://www.youtube.com/watch?v=7H0ABw3rZfE&t=9025s"
+    }
+  },
+  "G1253-32431": {
+    "0": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 200,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=3143s"
+    },
+    "1": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 215,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=3686s"
+    },
+    "2": {
+      "judges": [
+        "R",
+        "R",
+        "R"
+      ],
+      "kg": -225,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=4254s"
+    },
+    "3": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 150,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=10354s"
+    },
+    "4": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 157.5,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=10808s"
+    },
+    "5": {
+      "judges": [
+        "W",
+        "Y",
+        "Y"
+      ],
+      "kg": -162.5,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=11269s"
+    },
+    "6": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 210,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=16716s"
+    },
+    "7": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 225,
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=17081s"
+    },
+    "8": {
+      "basis": "observed_clean_lift",
+      "final_source": "https://www.youtube.com/watch?v=Zl2TzshPHw8&t=17540s",
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 235,
+      "observation": "正面录像中，张轩连续拉起 235 公斤，膝盖伸直、上身直立并停稳，双手随杠将杠铃放回台面。赛事记分板计为成功。转播画面在他离场后只出现 IPF 徽标。",
+      "replay_source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=17458s",
+      "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=17438s"
     }
   },
   "HKEXPO17-SBD-M-mao-chenyu": {
