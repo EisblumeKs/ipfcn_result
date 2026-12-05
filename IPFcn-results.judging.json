@@ -714,6 +714,89 @@
       "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=20084s"
     }
   },
+  "G1253-26589": {
+    "0": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 225,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=3131s"
+    },
+    "1": {
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -240,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=3832s"
+    },
+    "2": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 240,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=4582s"
+    },
+    "3": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 140,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=8361s"
+    },
+    "4": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 150,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=8980s"
+    },
+    "5": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 162.5,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=9764s"
+    },
+    "6": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 125,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=13242s"
+    },
+    "7": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 260,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=13873s"
+    },
+    "8": {
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -275,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=14393s"
+    }
+  },
   "G1253-32427": {
     "0": {
       "judges": [
@@ -956,6 +1039,95 @@
       "observation": "正面录像中，张轩连续拉起 235 公斤，膝盖伸直、上身直立并停稳，双手随杠将杠铃放回台面。赛事记分板计为成功。转播画面在他离场后只出现 IPF 徽标。",
       "replay_source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=17458s",
       "source": "https://www.youtube.com/watch?v=0onPq0U6-7c&t=17438s"
+    }
+  },
+  "G1253-32442": {
+    "0": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 195,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=962s"
+    },
+    "1": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 210,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=1833s"
+    },
+    "2": {
+      "final_source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=6295s",
+      "judges": [
+        "W",
+        "B",
+        "W"
+      ],
+      "jury": "no",
+      "jury_source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=2735s",
+      "kg": -225,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=2728s"
+    },
+    "3": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 130,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=6321s"
+    },
+    "4": {
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -140,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=7229s"
+    },
+    "5": {
+      "basis": "observed_incomplete_lift",
+      "final_source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=11232s",
+      "judges": [
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "kg": -140,
+      "observation": "140 公斤推离胸前后停滞，手肘仍弯曲。两侧保护员托起杠铃放回架上。",
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=8105s"
+    },
+    "6": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 200,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=11254s"
+    },
+    "7": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 210,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=12030s"
+    },
+    "8": {
+      "judges": [
+        "W",
+        "W",
+        "W"
+      ],
+      "kg": 222.5,
+      "source": "https://www.youtube.com/watch?v=wptc8HG-dG8&t=12839s"
     }
   },
   "HKEXPO17-SBD-M-mao-chenyu": {
