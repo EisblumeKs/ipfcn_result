@@ -324,8 +324,16 @@ def profile_judging(row, decisions):
         reporter = decision.get('reported_by')
         domestic_report = row['meet_type'] == 'domestic' and isinstance(reporter, str) and reporter.strip()
         if (not (international or domestic_report) or not loads
-                or loads[int(slot)] != decision['kg'] or not decision['kg']):
+                or loads[int(slot)] != decision['kg']):
             raise ValueError('Referee decision does not match attempted lift: ' + row['record_id'])
+        if decision.get('status') == 'passed':
+            if (decision['kg'] is not None or not decision.get('source')
+                    or any(k in decision for k in ('judges', 'jury', 'white_votes', 'scoreboard_change'))):
+                raise ValueError('Invalid passed attempt: ' + row['record_id'])
+            result[slot] = {'status': 'passed'}
+            continue
+        if not decision['kg']:
+            raise ValueError('Missing weight for referee decision: ' + row['record_id'])
         judges = decision.get('judges')
         jury = decision.get('jury')
         if judges is not None:
